@@ -1,0 +1,13 @@
+Month,Demand,Supply,Brand,Category,Gender,Price (INR),Rating (out of 5),Reviews,Popularity
+January,1200,1000,FabIndia,Kurta,Women,1299,4.5,320,High
+February,1100,1150,Allen Solly,Shirt,Men,1799,4.2,210,Medium
+March,1500,1400,Biba,Dress,Women,2499,4.6,500,High
+April,1300,1200,Peter England,T-Shirt,Men,899,4.1,180,Medium
+May,1200,1000,Van Heusen,Formal Shirt,Men,2199,4.3,275,High
+June,2000,1500,W for Woman,Ethnic Top,Women,1599,4.4,410,High
+July,1500,1400,Levi's,Jeans,Men,2999,4.7,600,High
+August,1600,1700,H&M,Hoodie,Unisex,2299,4,150,Medium
+september,1400,1300,ZARA,Jacket,Women,3499,4.5,370,High
+OCTOBER,1000,500,Max Fashion,Casual Wear,Women,799,4,100,Low
+NOVEMBER,12500,1200,Roadster,T-Shirt,Men,699,4.1,220,Medium
+DECEMBER,1000,1100,Pantaloons,Top,Women,1199,4.3,280,Medium
